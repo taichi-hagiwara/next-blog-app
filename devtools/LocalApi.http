@@ -1,0 +1,59 @@
+# [Ctrl]+[Alt]+[R] で各セクションを実行
+
+### カテゴリ一覧の取得
+GET http://localhost:3000/api/categories
+
+### カテゴリの作成
+POST http://localhost:3000/api/admin/categories
+Content-Type: application/json
+
+{
+  "name": "カテゴリ5"
+}
+
+### 記事の投稿
+POST http://localhost:3000/api/admin/posts
+Content-Type: application/json
+
+{
+  "title": "投稿X",
+  "content": "投稿Xの本文。<br/>投稿Xの本文。投稿Xの本文。",
+  "coverImageURL": "https://w1980.blob.core.windows.net/pg3/cover-img-red.jpg",
+  "categoryIds": [
+    "5ceff154-f09d-4903-9047-19d8db805e69",
+    "b1ed6075-c3ca-40e9-a133-0ba8411a3f26"
+  ]
+}
+
+### 投稿記事一覧の取得
+GET http://localhost:3000/api/posts
+
+### 投稿記事の取得
+GET http://localhost:3000/api/admin/posts/96e26f38-763b-4ce1-8f12-eb784efb65d5
+
+### 投稿記事の更新
+PUT http://localhost:3000/api/admin/posts/80fcf61c-ea39-43dc-a8bd-86c2a4a6f22e
+Content-Type: application/json
+
+{
+  "title": "投稿Z",
+  "content": "投稿Zの本文。<br/>投稿Zの本文。投稿Zの本文。",
+  "coverImageURL": "https://....",
+  "categoryIds": [
+    "5ceff154-f09d-4903-9047-19d8db805e69",
+    "b1ed6075-c3ca-40e9-a133-0ba8411a3f26"
+  ]
+}
+
+### カテゴリの削除
+
+DELETE http://localhost:3000/api/admin/categories/46ee0656-33c3-4ea7-a63f-06321c630844
+
+### カテゴリの名前を変更
+@category_id = 5ceff154-f09d-4903-9047-19d8db805e69
+PUT http://localhost:3000/api/admin/categories/{{category_id}}
+Content-Type: application/json
+
+{
+  "name": "カテゴリA"
+}
