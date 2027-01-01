@@ -1,0 +1,43 @@
+{
+  "input": "C:\\Users\\newta\\Downloads\\NN-\u8ab2\u984c2-\u6c0f\u540d.docx",
+  "fonts_by_char_count": {
+    "Consolas": 84,
+    "Meiryo UI": 19
+  },
+  "direct_run_formatting_runs": 47,
+  "direct_paragraph_formatting_paragraphs": 0,
+  "heading_like_paragraphs_not_heading_style": [],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "\u203b\u8d64\u6587\u5b57\u306f\u8aac\u660e\u6587\u306a\u306e\u3067\u63d0\u51fa\u6642\u306b\u524a\u9664\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "https://github.com/XXXX/next-blog-app",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "\u3000",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "\u2190",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": " ",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
